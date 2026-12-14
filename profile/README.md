@@ -20,6 +20,7 @@ We build enterprise software and maintain open-source Bazel rulesets and develop
 | --- | --- | --- | --- |
 | **[rules_vite](https://github.com/itstar-tech/rules_vite)** | Vite build, Vitest test, dev server, and Node CLI rules for Bazel. | Yes | Apache-2.0 |
 | **[rules_electron](https://github.com/itstar-tech/rules_electron)** | Hermetic Bazel rules for packaging Electron applications with `electron-builder`. | Yes | Apache-2.0 |
+| **[rules_podman](https://github.com/itstar-tech/rules_podman)** | Bazel rules and Bzlmod toolchain for running containers and Kubernetes manifests with Podman. | Yes | Apache-2.0 |
 
 ### Contributing & Support
 
