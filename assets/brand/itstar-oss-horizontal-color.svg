@@ -1,0 +1,119 @@
+<svg width="569" xmlns="http://www.w3.org/2000/svg" height="222" id="screenshot-0fe50948-6d98-80ad-8009-17f566d75918" viewBox="0 0 569 222" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" version="1.1"><style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZJhiI2B.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZthiI2B.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZNhiI2B.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZxhiI2B.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZBhiI2B.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZFhiI2B.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYAZ9hiA.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8SKtTN1OVgaY.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8SKtTPlOVgaY.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8SKtTOVOVgaY.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8SKtTNVOVgaY.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8SKtTNFOVgaY.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url(https://design.penpot.app/internal/gfonts/font/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8SKtTOlOV.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style><g id="shape-0fe50948-6d98-80ad-8009-17f566d75918"><defs><clipPath id="frame-clip-0fe50948-6d98-80ad-8009-17f566d75918-render-1" class="frame-clip frame-clip-def"><rect rx="0" ry="0" x="0" y="0" width="569" height="222.00000000000003" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"/></clipPath></defs><g class="frame-container-wrapper"><g class="frame-container-blur"><g class="frame-container-shadows"><g clip-path="url(#frame-clip-0fe50948-6d98-80ad-8009-17f566d75918-render-1)" fill="none"><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566d75918"><rect rx="0" ry="0" x="0" y="0" width="569" height="222.00000000000003" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="frame-background"/></g><g class="frame-children"><g id="shape-0fe50948-6d98-80ad-8009-17f56726cea2" rx="0" ry="0"><g id="shape-0fe50948-6d98-80ad-8009-17f566da3cec" width="192" height="174" rx="0" ry="0" style="fill: rgb(0, 0, 0);"><defs><linearGradient x1="172" y1="80" x2="120" y2="120" id="render-3-d" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#E1ADF8"/><stop offset="1" stop-color="#BE49F0"/></linearGradient><linearGradient x1="140" y1="168" x2="104" y2="122" id="render-3-f" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#8B38C9"/><stop offset="1" stop-color="#702FB4"/></linearGradient><linearGradient x1="150" y1="160" x2="112" y2="118" id="render-3-e" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#C86EF2"/><stop offset="1" stop-color="#9C3ED5"/></linearGradient><linearGradient x1="40" y1="58" x2="90" y2="100" id="render-3-j" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#8035C0"/><stop offset="1" stop-color="#A03FD3"/></linearGradient><linearGradient x1="108" y1="20" x2="104" y2="100" id="render-3-a" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#D98CF6"/><stop offset="1" stop-color="#BE49F0"/></linearGradient><linearGradient x1="28" y1="80" x2="84" y2="108" id="render-3-i" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#51229E"/><stop offset="1" stop-color="#7430B7"/></linearGradient><linearGradient x1="90" y1="20" x2="96" y2="100" id="render-3-b" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#C86EF2"/><stop offset="1" stop-color="#A03FD3"/></linearGradient><linearGradient x1="56" y1="168" x2="96" y2="122" id="render-3-g" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#54239F"/><stop offset="1" stop-color="#6D2BB3"/></linearGradient><linearGradient x1="48" y1="150" x2="88" y2="112" id="render-3-h" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#451C95"/><stop offset="1" stop-color="#6329AA"/></linearGradient><linearGradient x1="176" y1="56" x2="116" y2="112" id="render-3-c" gradientUnits="userSpaceOnUse" class="svg-def" gradientTransform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)"><stop stop-color="#99F6E4"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><g id="shape-0fe50948-6d98-80ad-8009-17f566dbd0c8" style="display: none;"><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dbd0c8"><rect width="184.32" height="170.08988764044943" x="31.680000000000007" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" style="fill: none;" ry="0" fill="none" rx="0" y="27.910112359550553"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dc534b"><defs><linearGradient x1="108" y1="20" x2="104" y2="100" id="render-5-a" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#D98CF6"/><stop offset="1" stop-color="#BE49F0"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dc534b"><path d="M120,37.685394287109375L135.74400329589844,86.85505676269531L120,131.52809143066406Z" fill="url(#render-5-a)" style="fill: url(&quot;#render-5-a&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dc534c"><defs><linearGradient x1="90" y1="20" x2="96" y2="100" id="render-6-b" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#C86EF2"/><stop offset="1" stop-color="#A03FD3"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dc534c"><path d="M120,37.685394287109375L120,131.52809143066406L104.25599670410156,86.85505676269531Z" fill="url(#render-6-b)" style="fill: url(&quot;#render-6-b&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dc534d"><defs><linearGradient x1="176" y1="56" x2="116" y2="112" id="render-7-c" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 34.080000, 15.006742)"><stop stop-color="#99F6E4"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dc534d"><path d="M145.82400512695312,77.86180114746094L212.63999938964844,79.71910095214844L130.0800018310547,122.53483581542969Z" fill="url(#render-7-c)" style="fill: url(&quot;#render-7-c&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcada6"><defs><linearGradient x1="172" y1="80" x2="120" y2="120" id="render-8-d" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#E1ADF8"/><stop offset="1" stop-color="#BE49F0"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcada6"><path d="M202.55999755859375,88.71235656738281L151.8719940185547,126.93370819091797L120,131.52809143066406Z" fill="url(#render-8-d)" style="fill: url(&quot;#render-8-d&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcada7"><defs><linearGradient x1="150" y1="160" x2="112" y2="118" id="render-9-e" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#C86EF2"/><stop offset="1" stop-color="#9C3ED5"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcada7"><path d="M151.8719940185547,126.93370819091797L177.21600341796875,191.54830932617188L120,131.52809143066406Z" fill="url(#render-9-e)" style="fill: url(&quot;#render-9-e&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcada8"><defs><linearGradient x1="140" y1="168" x2="104" y2="122" id="render-10-f" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#8B38C9"/><stop offset="1" stop-color="#702FB4"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcada8"><path d="M177.21600341796875,191.54830932617188L120,155.18426513671875L120,131.52809143066406Z" fill="url(#render-10-f)" style="fill: url(&quot;#render-10-f&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcada9"><defs><linearGradient x1="56" y1="168" x2="96" y2="122" id="render-11-g" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#54239F"/><stop offset="1" stop-color="#6D2BB3"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcada9"><path d="M120,155.18426513671875L62.78400421142578,191.54830932617188L120,131.52809143066406Z" fill="url(#render-11-g)" style="fill: url(&quot;#render-11-g&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcadaa"><defs><linearGradient x1="48" y1="150" x2="88" y2="112" id="render-12-h" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#451C95"/><stop offset="1" stop-color="#6329AA"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcadaa"><path d="M62.78400421142578,191.54830932617188L88.12800598144531,126.93370819091797L120,131.52809143066406Z" fill="url(#render-12-h)" style="fill: url(&quot;#render-12-h&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcadab"><defs><linearGradient x1="28" y1="80" x2="84" y2="108" id="render-13-i" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#51229E"/><stop offset="1" stop-color="#7430B7"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcadab"><path d="M88.12800598144531,126.93370819091797L37.44000244140625,88.71235656738281L120,131.52809143066406Z" fill="url(#render-13-i)" style="fill: url(&quot;#render-13-i&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcfa82"><defs><linearGradient x1="40" y1="58" x2="90" y2="100" id="render-14-j" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.960000, 0.000000, 0.000000, 0.977528, 24.000000, 24.000000)"><stop stop-color="#8035C0"/><stop offset="1" stop-color="#A03FD3"/></linearGradient></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566dcfa82"><path d="M37.44000244140625,88.71235656738281L104.25599670410156,86.85505676269531L120,131.52809143066406Z" fill="url(#render-14-j)" style="fill: url(&quot;#render-14-j&quot;);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566dcfa83"><defs fill="none" style="fill: rgb(0, 0, 0);"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566e44453"><g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="242" y="46" width="218" height="86" rx="0" ry="0"><defs><pattern patternUnits="objectBoundingBox" width="217.4375" height="104" id="fill-0-render-16-0"><g><rect width="217.4375" height="104" style="fill: rgb(27, 18, 64); fill-opacity: 1;"/></g></pattern></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566e44453"><text x="242" y="141" dominant-baseline="ideographic" textLength="217.4375" lengthAdjust="spacingAndGlyphs" style="text-transform: none; font-family: Inter; letter-spacing: -3px; font-style: normal; font-weight: 800; white-space: pre; font-size: 86px; text-decoration: none; direction: ltr; fill: rgb(27, 18, 64); fill-opacity: 1;">ItStar</text></g></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f566f3ad34"><g transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" class="text-container" x="494" y="152.5" width="51" height="25" rx="0" ry="0"><defs><pattern patternUnits="objectBoundingBox" width="51" height="33" id="fill-0-render-17-0"><g><rect width="51" height="33" style="fill: rgb(27, 18, 64); fill-opacity: 1;"/></g></pattern></defs><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f566f3ad34"><text x="494" y="181.5" dominant-baseline="ideographic" textLength="51" lengthAdjust="spacingAndGlyphs" style="text-transform: none; font-family: &quot;JetBrains Mono&quot;; letter-spacing: 2px; font-style: normal; font-weight: 800; white-space: pre; font-size: 25px; text-decoration: none; direction: ltr; fill: rgb(27, 18, 64); fill-opacity: 1;">OSS</text></g></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f567203f35"><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f567203f35"><rect rx="1" ry="1" x="244" y="158" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="214" height="12" style="fill: rgb(27, 18, 64); fill-opacity: 1;"/></g></g><g id="shape-0fe50948-6d98-80ad-8009-17f567239a00"><g class="fills" id="fills-0fe50948-6d98-80ad-8009-17f567239a00"><rect rx="0" ry="0" x="470" y="158" transform="matrix(1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000)" width="12" height="12" style="fill: rgb(20, 184, 166); fill-opacity: 1;"/></g></g></g></g></g></g></g></g></g></svg>

@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a reproducible bug in an ItStar OSS ruleset or tool.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear summary of the bug and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Environment
+      description: Bazel version, ruleset version, and OS (e.g. Bazel 8.2.1, rules_vite 0.x.y, Linux x86_64).
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Relevant `MODULE.bazel` / `BUILD.bazel` snippet or link to a minimal repro repository.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output
+      render: shell
+    validations:
+      required: false
