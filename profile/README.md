@@ -1,16 +1,10 @@
-<p align="center">
-  <a href="https://itstar.tech">
-    <img src="https://raw.githubusercontent.com/itstar-tech/.github/main/assets/brand/itstar-oss-portada-github.png" alt="ItStar OSS" width="100%" />
-  </a>
-</p>
+## ItStar OSS
 
-<p align="center">
+<p>
   <a href="https://itstar.tech"><img src="https://img.shields.io/badge/%E2%98%85%20ItStar-OSS-14B8A6?style=flat-square&labelColor=1B1240" alt="ItStar OSS" /></a>
   <a href="https://bazel.build"><img src="https://img.shields.io/badge/build-Bazel%20Bzlmod-5EEAD4?style=flat-square&labelColor=1B1240" alt="Bazel Bzlmod" /></a>
   <img src="https://img.shields.io/badge/license-Apache--2.0-BE49F0?style=flat-square&labelColor=1B1240" alt="Apache-2.0 License" />
 </p>
-
-## ItStar OSS
 
 We build enterprise software and maintain open-source Bazel rulesets and developer tooling extracted from our production monorepo.
 
